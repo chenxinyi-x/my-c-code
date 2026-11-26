@@ -27,3 +27,13 @@ gcc calculator.c -o calc
 ./calc
 # 提示输入表达式时，输入类似: 3 + 5
 # 输入 q 退出程序
+
+### 3. LeetCode 刷题代码
+
+存放于 `leetcode/` 目录下，用于记录数据结构与算法的练习。
+
+```bash
+# 编译 LeetCode 150 题 (逆波兰表达式求值)
+gcc leetcode/150_evalRPN.c -o evalRPN
+
+# 注意：该题在 LeetCode 平台上验证通过，本地测试需自行补充 main 函数和测试用例
