@@ -82,7 +82,10 @@ int main(int argc,char *argv[]) {
         printf("提示:请带上算式运行。例如:./calculator\"12+34*2\"\n");
         return 0;
     }
-    char* expression=argv[1];
+    char expression[256]="";
+    for(int i=1;i<argc;i++){
+        strcat(expression,argv[i]);
+    }
     printf("收到命令算式:%s\n",expression);
     int result=calculate(expression);
     printf("计算结果:%d\n",result);
