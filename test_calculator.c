@@ -58,6 +58,10 @@ int calculate(char* s) {
             continue;
         }
         
+        if(!isdigit(c)&&c!='+'&&c!='-'&&c!='*'&&c!='/'){
+            i++;
+            continue;
+        }
         if (isdigit(c)) {
             int val = 0;
             while (i < len && isdigit(s[i])) {
@@ -92,6 +96,7 @@ int main(){
 
     assert(calculate("5/0")==0);
 
+    assert(calculate("1+2#3")==5);
     printf("太棒了!所有测试用例通过!\n");
     return 0;
 }
